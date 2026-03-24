@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nick Cycling - Pixel Side Scroller</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Nick Cycling</h1>
+      <p class="hint">Space to start, A/D or ←/→ to ride, Space/W/↑ to jump. Don’t let kangaroos hit from side/below.</p>
+    </header>
+
+    <canvas id="game" width="960" height="540" aria-label="Nick Cycling game canvas"></canvas>
+
+    <section class="hud">
+      <span>State: <strong id="stateLabel">TITLE</strong></span>
+      <span>Distance: <strong id="distance">0</strong> m</span>
+      <span>Kangaroos Stomped: <strong id="stomps">0</strong></span>
+      <button id="restart" type="button">Reset Run</button>
+    </section>
+
+    <section class="score-entry" id="scoreEntry" aria-live="polite">
+      <label for="nameInput">High Score Name</label>
+      <input id="nameInput" type="text" maxlength="12" placeholder="NICK" />
+      <button id="saveScore" type="button">Save Score</button>
+      <span id="scoreSavedMsg"></span>
+    </section>
+  </main>
+
+  <script src="src/game.js"></script>
+</body>
+</html>
